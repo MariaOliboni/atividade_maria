@@ -1,0 +1,17 @@
+button{
+    background-color: #000784;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-size: 16px;
+    color: #e5e5e5;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 1px 1px 4px 0px #000784;
+    border: none;
+}
+
+button:hover{
+    padding: 16px;
+    background-color: #02075a;
+}

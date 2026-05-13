@@ -1,0 +1,20 @@
+
+.header {
+  background-color: #110369;
+  color: #e5e5e5;
+  padding: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+h2{
+  font-size: 40px;
+  margin: 0;
+}
+ 
